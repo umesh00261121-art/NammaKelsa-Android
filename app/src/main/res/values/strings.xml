@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Namma-Kelsa</string>
+    <string name="search">Search</string>
+    <string name="map">Map</string>
+    <string name="saved">Saved</string>
+    <string name="profile">Profile</string>
+
+    <string name="im_a_worker">I\'m a Worker</string>
+    <string name="im_a_customer">I\'m a Customer</string>
+    <string name="enter_phone">Enter Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="resend_otp">Resend OTP</string>
+
+    <string name="skill_painter">Painter</string>
+    <string name="skill_plumber">Plumber</string>
+    <string name="skill_tiler">Tiler</string>
+    <string name="skill_electrician">Electrician</string>
+    <string name="skill_gardener">Gardener</string>
+    <string name="skill_carpenter">Carpenter</string>
+    <string name="all">All</string>
+
+    <string name="call">CALL</string>
+    <string name="share">SHARE</string>
+    <string name="daily_rate">Daily Rate: ₹%d</string>
+    <string name="jobs_completed">%d Jobs Completed</string>
+    <string name="distance_km">%.1f km away</string>
+    <string name="no_workers_found">No workers found nearby</string>
+
+    <string name="edit_profile">Edit Profile</string>
+    <string name="name">Name</string>
+    <string name="skill">Skill</string>
+    <string name="available">Available for work</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="work_gallery">Work Gallery</string>
+    <string name="appear_in_searches">You appear in %d searches nearby</string>
+
+    <string name="distance_filter">Distance: %d km</string>
+</resources>
